@@ -20,6 +20,12 @@ python3 src/migrate.py ---legacy_reports_dir=../tezos-reward-distributor/reports
 
 From now on, BusinessConfig.py and BusinessConfigX.py files are useless. They can be deleted. All configuration is read from yaml configuration file which is created in ~/pymnt/cfg/ directory. All reports are copied to ~/pymnt/cfg and new reports will go there. 
 
+Command line interface has changed also. No need to provide paymentaddress. Run the payment application for cycle 70:
+```
+python3 src/main.py -D -M 3 -C 70
+```
+
+
 Nothing is special with migrate.py. It is there to ease users life and minimize errors. One may do the migration himself.
 
 Feel free to report issues. 
