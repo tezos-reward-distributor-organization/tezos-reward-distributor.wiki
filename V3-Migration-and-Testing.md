@@ -10,8 +10,8 @@ git checkout v3stage
 
 Once new repository is ready copy old business files to new repo.
 ```
-cp ../tezos-reward-distributor/src/BusinessConfig.py ./src/
-cp ../tezos-reward-distributor/src/BusinessConfigX.py ./src/
+cp ../tezos-reward-distributor/src/BusinessConfiguration.py ./src/
+cp ../tezos-reward-distributor/src/BusinessConfigurationX.py ./src/
 ```
 Run migration script to copy reports from old directory and create a yaml config file.
 ```
