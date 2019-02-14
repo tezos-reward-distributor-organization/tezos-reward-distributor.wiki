@@ -15,7 +15,7 @@ cp ../tezos-reward-distributor/src/BusinessConfigurationX.py ./src/
 ```
 Run migration script to copy reports from old directory and create a yaml config file.
 ```
-python3 src/migrate.py ---legacy_reports_dir ../tezos-reward-distributor/reports --reports_dir ~/pymnt/reports --config_dir ~/pymnt/cfg mypaymentaddress
+python3 src/migrate.py --legacy_reports_dir ../tezos-reward-distributor/reports --reports_dir ~/pymnt/reports --config_dir ~/pymnt/cfg mypaymentaddress
 ```
 
 From now on, BusinessConfig.py and BusinessConfigX.py files are useless. They can be deleted. All configuration is read from yaml configuration file which is created in ~/pymnt/cfg/ directory. All reports are copied to ~/pymnt/cfg and new reports will go there. 
