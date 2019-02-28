@@ -1,3 +1,5 @@
+# NEEDS UPDATES!!!!
+
 Payments are rounded according to pymnt_scale parameter found in BusinessConfigX.py. 
 
 
