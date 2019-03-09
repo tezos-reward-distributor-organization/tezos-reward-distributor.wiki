@@ -2,7 +2,7 @@ Tezos signer daemon can be configured to sign the operations with the secret key
 
 1. Configure Signer
 
-Replace "<myaddressalias>" with your alias. Replace "edesk1XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX" with your encryped private key. IP address and port selection are up to the user.
+Replace "`<myaddressalias>`" with your alias. Replace "edesk1XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX" with your encryped private key. IP address and port selection are up to the user.
 
 ```
 tezos-signer import secret key <myaddressalias> encrypted:edesk1XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -11,7 +11,7 @@ tezos-signer launch socket signer -a 127.0.0.1 -p 22000 -W
 
 2. Configure Client
 
-Replace "<myaddressalias>" with your alias. Replace "<PKH>" with your public key hash. Use the same host port combination from the previous step.
+Replace "`<myaddressalias>`" with your alias. Replace "`<PKH>`" with your public key hash. Use the same host port combination from the previous step.
 
 ```
 tezos-client import secret key <myaddressalias> tcp://127.0.0.1:22000/<PKH> -f
