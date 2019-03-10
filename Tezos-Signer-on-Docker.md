@@ -48,7 +48,7 @@ tezos-endorser-003-PsddFKi3 -R tcp://127.0.0.1:22000/tz1PKH run myaddressalias
 ```
 
 ## 5- Test
-To make sure that tezos-signer can survive terminal session dead, run tests after terminating the session the signer is launched.
+To make sure that tezos-signer can survive terminal session death, run tests after terminating the session the signer is launched.
 
 You must see tezos-signer process after running following command.
 
