@@ -6,7 +6,9 @@ Available configuration parameters are:
 
 **baking_address** : Address of the baker. It must be an implicit account (tz1). No alias is allowed.
 
-**payment_address** : This is the address where payments will be done from. A PKH or alias of implicit or originated account is accepted. 
+**payment_address** : This is the address where payments will be done from. A PKH or alias of implicit or originated account is accepted. For more information on payment addres please refer to following wiki page:
+
+https://github.com/habanoz/tezos-reward-distributor/wiki/Payment-Address
 
 **owners_map** : A dictionary of PKH and ratio ( decimal in the range [0-1]) pairs. Each item in this dictionary represents PKH of each balance owner and his ratio of the amount he owned in the total baking balance. Implicit or originated addresses are accepted. It is important that the sum of all ratios equals to 1. This map is optional if owners do not want to be paid for baking rewards, in this case, service fee remains in baking balance.
 
