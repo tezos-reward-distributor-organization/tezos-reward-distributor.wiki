@@ -6,11 +6,7 @@ Available configuration parameters are:
 
 **baking_address** : Address of the baker. It must be an implicit account (tz1). No alias is allowed.
 
-**payment_address** : This is the address where payments will be done from. A PKH or alias of implicit or originated account is accepted. An address can only be used for payments if it satisfies the following criteria:
-Public key of the address must be revealed. See tezos command line interface on how to run reveal command on tezos client. If an address is registered as delegate, there is no need to run reveal command.
-Secret key of the address must be known. If the payment address is an implicit address (tz), its secret key must be imported. If payment address is an originated address (KT), secret key of the manager address must be imported.
-If secret key is encrypted, tezos-signer must be used to sign payments. For instructions on how to use signer refer to related wikipage: https://github.com/habanoz/tezos-reward-distributor/wiki/How-to-use-tezos-signer
-Use of unencrypted secret key is also possible. The unencrypted secret key can be obtained from tezbox web wallet. An unencrypted secret key can be imported to the client using the command: tezos-client import secret key <alias> unencrypted:edskXXXXX
+**payment_address** : This is the address where payments will be done from. A PKH or alias of implicit or originated account is accepted. 
 
 **owners_map** : A dictionary of PKH and ratio ( decimal in the range [0-1]) pairs. Each item in this dictionary represents PKH of each balance owner and his ratio of the amount he owned in the total baking balance. Implicit or originated addresses are accepted. It is important that the sum of all ratios equals to 1. This map is optional if owners do not want to be paid for baking rewards, in this case, service fee remains in baking balance.
 
