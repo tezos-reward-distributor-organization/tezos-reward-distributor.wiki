@@ -20,8 +20,4 @@ https://github.com/habanoz/tezos-reward-distributor/wiki/Payment-Address
 
 **specials_map** : A dictionary of PKH and fee (decimal in the range [0-100] ) pairs. This dictionary can be used to set special service fee values for desired delegators.
 
-**pymnt_scale** : This parameter is used to set scaling for payment calculations. A payment amount is rounded down according to this scale. For example, if the payment amount is 3.45678 and pymnt_scale is 3, the actual payment amount will be 3.456. If you want to turn rounding off, set this value to None.
-
-**prcnt_scale** : This parameter is used to set scaling for percentage calculations. A percentage amount is rounded down according to this scale. For example, if a delegator owns 4.123456 % of total rewards and prcnt_scale is 4, the actual reward percentage will be 4.1234. If you want to turn rounding off, set this value to None.
-
 **delegator_pays_xfer_fee** : Default value is true. If set to false, the transfer fee for each payment is paid by the delegate. Otherwise, the transfer fee is deducted from the delegator reward.
