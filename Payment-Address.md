@@ -1,3 +1,6 @@
+NOTE: PART OF SPHINX DOCUMENTATION
+
+
 TRD is designed to work as a deamon. It expects use of tezos signer for encrypted payment accounts. Unencrypted payment accounts can be used without tezos signer. If a payment account is encrypted and not configured to be signed by tezos signer, TRD will freeze. 
 
 An address can only be used for payments if it satisfies the following criteria:
