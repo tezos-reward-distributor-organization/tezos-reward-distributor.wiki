@@ -1,3 +1,6 @@
+NOTE: THIS IS PART OF THE SPHINX DOCUMENTATION
+
+
 If you are interested in improving our project, this is just great! Our community looks forward to your contribution. Please follow this process:
 
 * Start a bug/feature issue on GitHub about your proposed change. Continue discussion until a solution is decided.
