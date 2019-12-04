@@ -1,3 +1,6 @@
+NOTE: THIS PAGE IS PART OF SPHINX
+
+
 By default configuration files are kept under ~/pymnt/cfg directory. Configuration directory can be changed with "-f" configuration option. Name of a configuration file should be the baker's address (e.g. tz1boot1pK9h2BVGXdyvfQSv8kd1LQM6H889.yaml).
 
 You can use configure.py tool to interactively create your configuration file, with ease.
