@@ -1,3 +1,6 @@
+NOTE: THIS IS PART OF THE SPHINX DOCUMENTATION
+
+
 It is possible to add tezos-reward-distributer as a Linux service. It can run in the background. In order to set up the service with default configuration arguments, run the following command:
 
 ```
