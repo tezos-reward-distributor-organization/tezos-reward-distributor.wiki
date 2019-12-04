@@ -1,3 +1,5 @@
+NOTE: THIS IS PART OF THE SPHINX DOCUMENTATION
+
 For a list of parameters, run:
 
 ```
