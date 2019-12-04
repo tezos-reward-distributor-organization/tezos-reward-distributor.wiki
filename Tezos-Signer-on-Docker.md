@@ -1,3 +1,5 @@
+NOTE: THIS PAGE IS IN SPHINX
+
 
 In tezos mainnet it is not safe to keep private keys unencrypted. Many use HSM (Hardware Security Module) to keep private keys. Luckily HSMs are not the only option.
 
