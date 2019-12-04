@@ -1,3 +1,7 @@
+NOTE: THIS PAGE IS ALREADY PART OF SPHINX
+
+
+
 Welcome to the tezos-reward-distributor wiki!
 
 For an introduction you may refer to medium article.
